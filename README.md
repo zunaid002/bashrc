@@ -1,2 +1,2 @@
 # bashrc
-my riced bashrc.
+# My riced bashrc.
