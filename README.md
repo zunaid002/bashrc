@@ -1,0 +1,2 @@
+# bashrc
+my riced bashrc.
